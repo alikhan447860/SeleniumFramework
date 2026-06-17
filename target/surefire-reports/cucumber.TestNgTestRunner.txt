@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: cucumber.TestNgTestRunner
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 33.39 s -- in cucumber.TestNgTestRunner

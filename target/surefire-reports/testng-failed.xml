@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="AlikhanSDET.AbstractComponents.Listeners"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="submit order test(failed)" verbose="0">
+    <classes>
+      <class name="AlikhanSDET.standAloneTest">
+        <methods>
+          <include name="launchApplication"/>
+          <include name="orderHistoryTest"/>
+          <include name="tearDown"/>
+          <include name="submitorder" invocation-numbers="1"/>
+        </methods>
+      </class> <!-- AlikhanSDET.standAloneTest -->
+    </classes>
+  </test> <!-- submit order test(failed) -->
+  <test thread-count="5" parallel="tests" name="Error Validation Test(failed)" verbose="0">
+    <classes>
+      <class name="AlikhanSDET.ErroValidation">
+        <methods>
+          <include name="ProductErrorvalidation"/>
+          <include name="launchApplication"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- AlikhanSDET.ErroValidation -->
+    </classes>
+  </test> <!-- Error Validation Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
