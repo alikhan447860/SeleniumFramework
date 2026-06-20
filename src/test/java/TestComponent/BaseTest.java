@@ -41,7 +41,7 @@ public class BaseTest {
 
 		if (browsername.equalsIgnoreCase("chrome")) {
 			WebDriverManager.chromedriver().setup();
-			// create a single ChromeDriver instance and assign it to the class field
+			// create a single ChromeDriver instance and assign it to the classes field
 			driver = new ChromeDriver();
 			// print capabilities by casting to ChromeDriver so we can access getCapabilities()
 			System.out.println(((ChromeDriver) driver).getCapabilities());
