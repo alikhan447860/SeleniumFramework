@@ -111,7 +111,7 @@ public class BaseTest {
 			}
 		}
 
-		// String to HashMap - use Jackson Databind
+		// String to HashMap - use Jackson Databind hello ji
 		ObjectMapper mapper = new ObjectMapper();
 		List<HashMap<String, String>> data = mapper.readValue(jsonContent,
 				new TypeReference<List<HashMap<String, String>>>() {
